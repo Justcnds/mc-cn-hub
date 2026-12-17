@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "cnhub",
+  "version": "1.0.0",
+  "name": "西恩游戏模组总控台",
+  "description": "统一收纳「西恩游戏模组」创造物品栏，一键开启/关闭/专注切换所有自制玩法模组，实时检测热键冲突，并支持关闭时自动现场复位清理与房主联机同步。",
+  "authors": [
+    "没钱买面包のcn"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/cnhub/icon.png",
+  "environment": "*",
+  "mixins": [
+    "cnhub.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      "com.cnhub.shell.CnHubShellMod"
+    ],
+    "client": [
+      "com.cnhub.shell.CnHubShellMod"
+    ],
+    "modmenu": [
+      "com.cnhub.shell.CnHubModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "1.20.4",
+    "java": ">=17"
+  }
+}

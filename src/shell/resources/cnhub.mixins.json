@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.cnhub.shell.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "InventoryPaperdollEmfMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
