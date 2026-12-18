@@ -45,7 +45,7 @@ public final class HubUiHelper {
             try {
                 class_310 mc = class_310.method_1551();
                 if (mc != null && mc.method_1478() != null && mc.method_1478().method_14486(hubIcon).isEmpty()) {
-                    File diskF = new File("E:\\cursorProject\\mc-cn-hub\\src\\shell\\resources\\assets\\cnhub\\textures\\gui\\icons\\" + k + ".png");
+                    File diskF = new File("src\\shell\\resources\\assets\\cnhub\\textures\\gui\\icons\\" + k + ".png");
                     if (!diskF.isFile()) {
                         class_2960 modOwnIcon = new class_2960(k, "icon.png");
                         if (mc.method_1478().method_14486(modOwnIcon).isPresent()) {
@@ -68,7 +68,7 @@ public final class HubUiHelper {
         diskLoaded = true;
 
         String[] roots = {
-                "E:\\cursorProject\\mc-cn-hub\\src\\shell\\resources\\assets\\cnhub\\textures\\gui",
+                "src\\shell\\resources\\assets\\cnhub\\textures\\gui",
                 "config\\cn-hub\\textures\\gui"
         };
         File guiRoot = null;

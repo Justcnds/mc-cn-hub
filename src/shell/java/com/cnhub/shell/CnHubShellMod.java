@@ -332,7 +332,7 @@ public class CnHubShellMod implements ModInitializer, ClientModInitializer {
     private static String resolveHotJarPath() {
         String existing = CnHubBridge.getLastHotJarPath();
         if (existing != null && new File(existing).isFile()) return existing;
-        String devPath = "E:\\cursorProject\\mc-cn-hub\\build\\libs\\mc-cn-hub-hot.jar";
+        String devPath = "build\\libs\\mc-cn-hub-hot.jar";
         if (new File(devPath).isFile()) return devPath;
         Path cfgJar = FabricLoader.getInstance().getConfigDir().resolve("cn-hub").resolve("hot.jar");
         if (cfgJar.toFile().isFile()) return cfgJar.toAbsolutePath().toString();
